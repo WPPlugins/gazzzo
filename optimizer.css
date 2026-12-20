@@ -1,0 +1,10 @@
+.plio-status { margin-block: .75em; overflow-wrap: anywhere; }
+.plio-status[hidden], .plio-preview[hidden] { display: none; }
+.plio-status[data-state="success"] .plio-heading { color: #237044; }
+.plio-status[data-state="error"] .plio-heading { color: #b42318; }
+.plio-status[data-state="progress"] .plio-heading { color: #526579; }
+.plio-results { display: grid; gap: .5em; margin-block: .5em; }
+.plio-result { display: flex; align-items: center; gap: .65em; min-width: 0; }
+.plio-preview { width: 56px; height: 56px; object-fit: contain; flex: 0 0 56px; }
+.plio-result span { min-width: 0; }
+.plio-total { font-weight: 600; }

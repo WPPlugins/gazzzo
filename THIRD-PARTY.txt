@@ -1,0 +1,13 @@
+libheif-bundle.js is copied unchanged from libheif-js 1.23.7, libheif-wasm/.
+Kiril Vatev and contributors, LGPL-3.0. See LICENSE-libheif-js.txt.
+https://github.com/catdad-experiments/libheif-js
+https://registry.npmjs.org/libheif-js/-/libheif-js-1.23.7.tgz
+libheif, copyright Struktur AG, Dirk Farin and contributors, LGPL v3 (LICENSE-libheif.txt).
+https://github.com/strukturag/libheif/tree/v1.23.7
+libde265, copyright Struktur AG and contributors, LGPL v3 (LICENSE-libde265.txt).
+https://github.com/strukturag/libde265/tree/v1.0.15
+For sources and build options see build-emscripten.sh in libheif v1.23.7
+(default HEVC dependency above) and scripts/install.js in libheif-js.
+Rebuild with Emscripten and the wrapper bundler, or replace libheif-bundle.js
+with a compatible build exporting libheif(). Modification and debugging
+of the LGPL components are permitted. No remote runtime dependencies.
